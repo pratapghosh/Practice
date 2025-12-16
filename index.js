@@ -3,3 +3,4 @@ let b=20;
 
 let sum=a
 let x=10
+let y=12
